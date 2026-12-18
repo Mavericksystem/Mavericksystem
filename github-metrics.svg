@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="415.81374573276105" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="415.81374573276105" y="0" width="30.875341544440083" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="446.68908727720117" y="0" width="4.989495775164608" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="451.67858305236575" y="0" width="4.17228716024062" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="455.8508702126063" y="0" width="3.3063795494005386" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="459.15724976200687" y="0" width="0.4902374723944991" height="8" fill="#336790"/>
-                    <rect mask="url(#languages-bar)" x="459.64748723440135" y="0" width="0.2994015365128381" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="459.9468887709142" y="0" width="0.05311122908575562" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="415.8012854309996" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="415.8012854309996" y="0" width="30.874416331946314" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="446.6757017629459" y="0" width="4.989346259609546" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="451.6650480225555" y="0" width="4.185946523144109" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="455.85099454569956" y="0" width="3.306280470215816" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="459.1572750159154" y="0" width="0.49022278190650187" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="459.64749779782187" y="0" width="0.29939256462691294" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="459.94689036244876" y="0" width="0.053109637551208906" height="8" fill="#012456"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -1118,7 +1118,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>career-ops-hq/career-ops</span>
-                                        <span>starred 24 days ago</span>
+                                        <span>starred 25 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.</div>
@@ -1139,7 +1139,7 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
                                         </svg>
-                                        89.2k
+                                        89.3k
                                     </div>
                                     <div>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -1152,13 +1152,13 @@
                                             <path d="M8 9.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
                                             <path fill-rule="evenodd" d="M8 0a8 8 0 100 16A8 8 0 008 0zM1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0z"/>
                                         </svg>
-                                        2.58k
+                                        2.60k
                                     </div>
                                     <div>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                                         </svg>
-                                        6.49k
+                                        6.52k
                                     </div>
                                 </div>
                             </section>
@@ -1288,7 +1288,7 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
                                         </svg>
-                                        85.7k
+                                        85.8k
                                     </div>
                                     <div>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -1317,7 +1317,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 18 Dec 2026, 10:30:06 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 18 Dec 2026, 23:08:00 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
